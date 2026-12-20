@@ -43,10 +43,11 @@ Final-Project-Sistem-Tertanam/
 
 ## Cara Menjalankan
 
-1. Buka `main.cpp` menggunakan Arduino IDE / PlatformIO (Arduino-ESP32 Core 3.3.12).
-2. Pilih board **ESP32S3 Dev Module** (Tools → Board).
-3. Upload ke board.
-4. Lihat hasil melalui Serial Monitor (baud rate 115200).
+1. Rangkai seperti pada skematik.
+2. Buka `main.cpp` menggunakan Arduino IDE / PlatformIO (Arduino-ESP32 Core 3.3.12).
+3. Pilih board **ESP32S3 Dev Module** (Tools → Board).
+4. Upload ke board.
+5. Lihat hasil melalui Serial Monitor (baud rate 115200).
 
 ## Video Demonstrasi
 <div align="center">
