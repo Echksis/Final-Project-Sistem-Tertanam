@@ -35,10 +35,12 @@ Final-Project-Sistem-Tertanam/
 Tempat foto rangkaian rangkaian di folder `images/`, lalu tampilkan seperti di bawah:
 
 ### Rangkaian Lengkap
-![Rangkaian Lengkap](images/rangkaian-lengkap.jpg)
+![Rangkaian Lengkap]
+<img width="1124" height="1399" alt="ESP32 Breadboard Prototyping Setup" src="https://github.com/user-attachments/assets/a016204b-7ed6-4d02-b109-5a0c9c9d1bc1" />
 
 ### Skematik
-![Skematik](images/skematik.jpg)
+![Skematik]
+<img width="1536" height="1024" alt="ESP32-S3 Sensor Interface Schematic" src="https://github.com/user-attachments/assets/9e59798c-9fe0-4d2d-95cd-938892d9afd2" />
 
 ## 🚀 Cara Menjalankan
 
@@ -48,4 +50,6 @@ Tempat foto rangkaian rangkaian di folder `images/`, lalu tampilkan seperti di b
 4. Lihat hasil melalui Serial Monitor (baud rate 115200).
 
 ## 🎬 Video Demonstrasi
+https://github.com/user-attachments/assets/e5849def-e048-405f-b4c1-4e1f532ccc6b
+
 
