@@ -2,14 +2,14 @@
 
 Proyek UAS mata kuliah Sistem Tertanam (Embedded System).
 
-## 👥 Anggota Kelompok
+## Anggota Kelompok
 
 | Nama | Email |
 |------|-------|
 | Najib Fathir Rizqi  | 5024241088 |
 | Yusuf Fadilah Pradana Utama | 5024241025 |
 
-## 📁 Struktur Repository
+## Struktur Repository
 
 ```
 Final-Project-Sistem-Tertanam/
@@ -18,7 +18,7 @@ Final-Project-Sistem-Tertanam/
 └── Video FP.mp4                                  # Video demonstrasi
 ```
 
-## 🛠️ Teknologi & Komponen
+## Teknologi & Komponen
 
 | Kode | Jumlah | Komponen | Spesifikasi / Keterangan |
 |------|--------|----------|--------------------------|
@@ -30,26 +30,26 @@ Final-Project-Sistem-Tertanam/
 | R2 | 1 | Resistor 10 kΩ | Resistor pull-up eksternal tombol wake-up ke 3V3 |
 | P1 | 1 | Breadboard & Kabel Jumper | Media perakitan rangkaian + kabel USB 5 V (catu daya) |
 
-## 📷 Foto Rangkaian
-
-Tempat foto rangkaian rangkaian di folder `images/`, lalu tampilkan seperti di bawah:
-
+## Foto Rangkaian
 ### Rangkaian Lengkap
-![Rangkaian Lengkap]
-<img width="1124" height="1399" alt="ESP32 Breadboard Prototyping Setup" src="https://github.com/user-attachments/assets/a016204b-7ed6-4d02-b109-5a0c9c9d1bc1" />
+<div align="center">
+<img width="400" alt="ESP32 Breadboard Prototyping Setup" src="https://github.com/user-attachments/assets/a016204b-7ed6-4d02-b109-5a0c9c9d1bc1" />
+</div>
 
 ### Skematik
-![Skematik]
-<img width="1536" height="1024" alt="ESP32-S3 Sensor Interface Schematic" src="https://github.com/user-attachments/assets/9e59798c-9fe0-4d2d-95cd-938892d9afd2" />
+<div align="center">
+<img width="600" alt="ESP32-S3 Sensor Interface Schematic" src="https://github.com/user-attachments/assets/9e59798c-9fe0-4d2d-95cd-938892d9afd2" />
+</div>
 
-## 🚀 Cara Menjalankan
+## Cara Menjalankan
 
 1. Buka `main.cpp` menggunakan Arduino IDE / PlatformIO (Arduino-ESP32 Core 3.3.12).
 2. Pilih board **ESP32S3 Dev Module** (Tools → Board).
 3. Upload ke board.
 4. Lihat hasil melalui Serial Monitor (baud rate 115200).
 
-## 🎬 Video Demonstrasi
-https://github.com/user-attachments/assets/e5849def-e048-405f-b4c1-4e1f532ccc6b
-
+## Video Demonstrasi
+<div align="center">
+ <video src="https://github.com/user-attachments/assets/e5849def-e048-405f-b4c1-4e1f532ccc6b" width="500" controls></video>
+</div>
 
