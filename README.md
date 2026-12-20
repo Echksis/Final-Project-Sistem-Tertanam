@@ -4,7 +4,7 @@ Proyek UAS mata kuliah Sistem Tertanam (Embedded System).
 
 ## Anggota Kelompok
 
-| Nama | Email |
+| Nama | NRP |
 |------|-------|
 | Najib Fathir Rizqi  | 5024241088 |
 | Yusuf Fadilah Pradana Utama | 5024241025 |
